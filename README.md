@@ -101,14 +101,13 @@ miguel@utp:~$ cat next.txt
 
 | Project | What it is | Stack | Highlights |
 |:--|:--|:--|:--|
-| **[DevMatch](https://github.com/MiguelE0911)** <br/>*Integrator & Lead Infra* | Platform matching developers with projects | `Django` `PostgreSQL` `Tailwind` | OAuth 2.0/PKCE, DB triggers, soft deletes, audit logs, GitHub Actions CI · **2,161 tests** |
-| **[CoreSync](https://github.com/MiguelE0911)** | Remote admin & monitoring desktop app for Windows servers | `Python` `PySide6` `WinRM` `SSH` | SHA-256 verified backups, Windows Credential Manager · **185 pytest** |
+| **DevMatch** <br/>*Integrator & Lead Infra* | Platform matching developers with projects | `Django` `PostgreSQL` `Tailwind` | OAuth 2.0/PKCE, DB triggers, soft deletes, audit logs, GitHub Actions CI · **2,161 tests** |
+| **[CoreSync](https://github.com/MiguelE0911/core-sync)** | Remote admin & monitoring desktop app for Windows servers | `Python` `PySide6` `WinRM` `SSH` | SHA-256 verified backups, Windows Credential Manager · **185 pytest** |
 | **[DuinoVisor](https://github.com/MiguelE0911/duino-visor)** <br/>[🔗 Live app](https://miguele0911.github.io/duino-visor/) | Arduino 101 / Mega 2560 control & telemetry suite | `C++` `Python` `Web Bluetooth` | Offline PWA, interactive breadboard / 3D traffic light, `arduino-cli` flashing · **292 pytest + 87 Node tests** |
-| **[Kobra](https://github.com/MiguelE0911)** | Enterprise accounts-receivable system | `C#` `ADO.NET` `SQL Server` | 4 layers (UI / Negocio / Datos / Entidades), credit limits, ITBMS billing, aging reports |
-| **[Forty Five Jewelry](https://github.com/MiguelE0911)** | Transactional 3D e-commerce | `Next.js` `Supabase` `Three.js` | Atomic stock-reservation RPCs, layered rate limiting |
-| **[SIGBC](https://github.com/MiguelE0911)** | Cinema management & ticketing | `Java 21` `JavaFX` `CockroachDB` | PDF tickets with QR codes (iText + ZXing) |
+| **[Kobra](https://github.com/MiguelE0911/kobra)** | Enterprise accounts-receivable system | `C#` `ADO.NET` `SQL Server` | 4 layers (UI / Negocio / Datos / Entidades), credit limits, ITBMS billing, aging reports |
+| **[Forty Five Jewelry](https://forty-five-jewelry.vercel.app/)** | Transactional 3D e-commerce | `Next.js` `Supabase` `Three.js` | Atomic stock-reservation RPCs, layered rate limiting |
+| **[SIGBC](https://github.com/MiguelE0911/SMG-DS3)** | Cinema management & ticketing | `Java 21` `JavaFX` `CockroachDB` | PDF tickets with QR codes (iText + ZXing) |
 
-> 💡 Replace each `github.com/MiguelE0911` link with the real repo URL.
 
 ---
 
