@@ -106,7 +106,7 @@ miguel@utp:~$ cat next.txt
 | **[DuinoVisor](https://github.com/MiguelE0911/duino-visor)** <br/>[🔗 Live app](https://miguele0911.github.io/duino-visor/) | Arduino 101 / Mega 2560 control & telemetry suite | `C++` `Python` `Web Bluetooth` | Offline PWA, interactive breadboard / 3D traffic light, `arduino-cli` flashing · **292 pytest + 87 Node tests** |
 | **[Kobra](https://github.com/MiguelE0911/kobra)** | Enterprise accounts-receivable system | `C#` `ADO.NET` `SQL Server` | 4 layers (UI / Negocio / Datos / Entidades), credit limits, ITBMS billing, aging reports |
 | **[Forty Five Jewelry](https://forty-five-jewelry.vercel.app/)** | Transactional 3D e-commerce | `Next.js` `Supabase` `Three.js` | Atomic stock-reservation RPCs, layered rate limiting |
-| **[SIGBC](https://github.com/MiguelE0911/SMG-DS3)** | Cinema management & ticketing | `Java 21` `JavaFX` `CockroachDB` | PDF tickets with QR codes (iText + ZXing) |
+| **[SIGBC](https://github.com/MiguelE0911/SIGBC-DS3)** | Cinema management & ticketing | `Java 21` `JavaFX` `CockroachDB` | PDF tickets with QR codes (iText + ZXing) |
 
 
 ---
